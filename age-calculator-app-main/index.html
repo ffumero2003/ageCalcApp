@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./index.css">
+  
+  <title>Frontend Mentor | Age calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="center-wrapper">
+    <div class="container">
+      <form class="age-form">
+
+        <div class="input-group">
+          <h5>DAY</h5>
+          <input type="number" placeholder="DD" id="dayInput">
+        </div>
+
+        <div class="input-group">
+          <h5>MONTH</h5>
+          <input type="number" placeholder="MM" id="monthInput">
+        </div>
+
+        <div class="input-group"> 
+          <h5>YEAR</h5>
+          <input type="number" placeholder="YYYY" id="yearInput">
+        </div>
+        
+      </form>
+      <div class="line-container">
+        <hr class="line" />
+        <div class="circle-button">
+          <img src="./assets/images/icon-arrow.svg" alt="icon" />
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="results-line">
+          <span class="number" id="yearRes">--</span>
+          <span class="label">years</span>
+        </div>
+        <div class="results-line">
+          <span class="number" id="monthRes">--</span>
+          <span class="label">months</span>
+        </div>
+        <div class="results-line">
+          <span class="number" id="dayRes">--</span>
+          <span class="label">days</span>
+        </div>
+      </div>
+      
+      
+    </div>
+  </div>
+  
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  <script src="./index.js"></script>
+</body>
+</html>
